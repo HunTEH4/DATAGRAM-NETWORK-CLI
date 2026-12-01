@@ -2,10 +2,10 @@
 
 # Datagram Network — Node Setup & Readiness CLI
 
-[![Network](https://shields.io)](https://github.comObi1Web3/DATAGRAM-NETWORK-CLI)
-[![Category](https://shields.io)](https://github.comObi1Web3/DATAGRAM-NETWORK-CLI)
-[![Release](https://shields.io)](https://github.comObi1Web3/DATAGRAM-NETWORK-CLI/releases)
-[![License](https://shields.io)](LICENSE)
+[![Network](https://img.shields.io/badge/Datagram-Alpha_Testnet-00C853?style=for-the-badge)](https://github.com/Obi1Web3/DATAGRAM-NETWORK-CLI/DATAGRAM-NETWORK-CLI)
+[![Category](https://img.shields.io/badge/DePIN-Web3_Infrastructure-2962FF?style=for-the-badge)](https://github.com/Obi1Web3/DATAGRAM-NETWORK-CLI/DATAGRAM-NETWORK-CLI)
+[![Release](https://img.shields.io/badge/Release-v0.1.0--alpha-orange?style=for-the-badge)](https://github.com/Obi1Web3/DATAGRAM-NETWORK-CLI/DATAGRAM-NETWORK-CLI/releases)
+[![License](https://img.shields.io/github/license/Obi1Web3/DATAGRAM-NETWORK-CLI?style=for-the-badge)](LICENSE)
 
 **CLI setup guide, automated PowerShell node readiness diagnostics, and telemetry verification scripts for Datagram Network node operators.**
 
@@ -18,7 +18,7 @@
 Run the pre-flight node readiness check directly from PowerShell:
 
 ```powershell
-git clone https://github.comObi1Web3/DATAGRAM-NETWORK-CLI.git
+git clone https://github.com/Obi1Web3/DATAGRAM-NETWORK-CLI/DATAGRAM-NETWORK-CLI.git
 cd DATAGRAM-NETWORK-CLI
 .\scripts\check-datagram-node.ps1
 ```
@@ -133,4 +133,5 @@ screen -r datagram
   <p align="center">
   <img src="https://komarev.com/ghpvc/?username=SKaaalper&color=yellow" alt="Profile Views" />
 </p>
+
 
