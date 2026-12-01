@@ -1,3 +1,42 @@
+<div align="center">
+
+# Datagram Network — Node Setup & Readiness CLI
+
+[![Network](https://shields.io)](https://github.comObi1Web3/DATAGRAM-NETWORK-CLI)
+[![Category](https://shields.io)](https://github.comObi1Web3/DATAGRAM-NETWORK-CLI)
+[![Release](https://shields.io)](https://github.comObi1Web3/DATAGRAM-NETWORK-CLI/releases)
+[![License](https://shields.io)](LICENSE)
+
+**CLI setup guide, automated PowerShell node readiness diagnostics, and telemetry verification scripts for Datagram Network node operators.**
+
+</div>
+
+---
+
+## Quick Start & Automated Diagnostics
+
+Run the pre-flight node readiness check directly from PowerShell:
+
+```powershell
+git clone https://github.comObi1Web3/DATAGRAM-NETWORK-CLI.git
+cd DATAGRAM-NETWORK-CLI
+.\scripts\check-datagram-node.ps1
+```
+
+### Sample Diagnostic Output
+
+```text
+[✓] OS & Environment Check   : Windows / PowerShell Verified
+[✓] CPU & Memory Allocation  : Meets Datagram Alpha Specs
+[✓] Network & Port Check     : Inbound/Outbound Connectivity Reachable
+[✓] Runtime & CLI Check      : Dependencies Installed & Ready
+[✓] Telemetry Endpoint       : Datagram Alpha Testnet Reachable
+-----------------------------------------------------------------------
+STATUS: NODE READY FOR DEPLOYMENT
+```
+
+---
+
 ## 📡 Datagram Network — Node Setup Guide (Early Alpha)
 
 ![image](https://github.com/user-attachments/assets/2134be74-1523-4fc1-999f-897c2fa0cbb2)
@@ -94,3 +133,4 @@ screen -r datagram
   <p align="center">
   <img src="https://komarev.com/ghpvc/?username=SKaaalper&color=yellow" alt="Profile Views" />
 </p>
+
