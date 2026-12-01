@@ -15,10 +15,18 @@
 
 ## Quick Start & Automated Diagnostics
 
-Run the pre-flight node readiness check directly from PowerShell:
+Run the pre-flight node readiness check on **Ubuntu / Linux VPS** or **Windows**:
 
+**Linux / Ubuntu VPS (Bash):**
+```bash
+git clone https://github.com/Obi1Web3/DATAGRAM-NETWORK-CLI.git
+cd DATAGRAM-NETWORK-CLI
+./scripts/check-datagram-node.sh
+```
+
+**Windows (PowerShell):**
 ```powershell
-git clone https://github.com/Obi1Web3/DATAGRAM-NETWORK-CLI/DATAGRAM-NETWORK-CLI.git
+git clone https://github.com/Obi1Web3/DATAGRAM-NETWORK-CLI.git
 cd DATAGRAM-NETWORK-CLI
 .\scripts\check-datagram-node.ps1
 ```
@@ -133,6 +141,7 @@ screen -r datagram
   <p align="center">
   <img src="https://komarev.com/ghpvc/?username=SKaaalper&color=yellow" alt="Profile Views" />
 </p>
+
 
 
 
